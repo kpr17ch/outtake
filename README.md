@@ -166,7 +166,7 @@ Built at the Cursor Hackathon Heilbronn 2026 by
 
 - **Kai Perich** ([@kpr17ch](https://github.com/kpr17ch))
 - **Daniel Trebis**
-- **David Perich**
+- **David Perich** ([@freedave111](https://github.com/freedave111))
 
 Write-up of the event: https://www.creators-ecosystem.de/de/blog/cursor-hackathon-heilbronn-2026-de
 
